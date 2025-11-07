@@ -1,0 +1,8 @@
+2025/10/26-13:22:37.483 4688 Recovering log #13
+2025/10/26-13:22:37.516 4688 Delete type=0 #13
+2025/10/26-13:22:37.516 4688 Delete type=3 #11
+2025/10/26-13:26:52.600 178c Level-0 table #18: started
+2025/10/26-13:26:52.600 178c Level-0 table #18: 0 bytes OK
+2025/10/26-13:26:52.610 178c Delete type=0 #16
+2025/10/26-13:26:52.612 178c Manual compaction at level-0 from '!folders!6PmNgdAU8WO1cFlx' @ 72057594037927935 : 1 .. '!tables.results!phbsplTeleportMi.yJ4FhyyZvenG7AJl' @ 0 : 0; will stop at (end)
+2025/10/26-13:26:52.613 178c Manual compaction at level-1 from '!folders!6PmNgdAU8WO1cFlx' @ 72057594037927935 : 1 .. '!tables.results!phbsplTeleportMi.yJ4FhyyZvenG7AJl' @ 0 : 0; will stop at (end)

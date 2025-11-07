@@ -1,0 +1,8 @@
+2025/10/25-15:46:27.015 1d4c Recovering log #26
+2025/10/25-15:46:27.031 1d4c Delete type=0 #26
+2025/10/25-15:46:27.032 1d4c Delete type=3 #24
+2025/10/25-15:53:44.181 4fc8 Level-0 table #31: started
+2025/10/25-15:53:44.181 4fc8 Level-0 table #31: 0 bytes OK
+2025/10/25-15:53:44.184 4fc8 Delete type=0 #29
+2025/10/25-15:53:44.213 4fc8 Manual compaction at level-0 from '!folders!1e5Sn8OXxEQ57GSD' @ 72057594037927935 : 1 .. '!items.effects!zcldCuqOg3dphUVI.32j3ZeNMMCk1QLlM' @ 0 : 0; will stop at (end)
+2025/10/25-15:53:44.213 4fc8 Manual compaction at level-1 from '!folders!1e5Sn8OXxEQ57GSD' @ 72057594037927935 : 1 .. '!items.effects!zcldCuqOg3dphUVI.32j3ZeNMMCk1QLlM' @ 0 : 0; will stop at (end)
